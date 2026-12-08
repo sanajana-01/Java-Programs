@@ -1,22 +1,34 @@
 import java.util.Scanner;
-
-class program3
+class program3 
 {
-    public static void main (String A[])
+    public static void main(String A[])
     {
-        Scanner scanner = null;
-        int iValue1 = 0, iValue2 = 0, iResult = 0;
+        int iValue = 0;
+        boolean bRet = false;
+        Scanner scanner = new Scanner (System.in);
 
-        scanner = new Scanner(System.in);
+        System.out.println("Enter the number :");
+        iValue = scanner.nextInt();
 
-        System.out.println("Enter first number");
-        iValue1 = scanner.nextInt();
+       bRet =  Divisible(iValue);
+       if(bRet)
+       {
+            System.out.println(iValue+"is Divisible by 5");
+       }
+       else
+       {
+            System.out.println(iValue+"is not Divisible by 5");
+       }
+    }    
 
-        System.out.println("Enter second number");
-        iValue2 = scanner.nextInt();
 
-        iResult = iValue1 + iValue2;
-        System.out.println("Addition is : " + iResult);
-
+    static boolean Divisible(int iNo)
+    {
+        if((iNo % 5) == 0)
+        {
+            return true;
+        }
+        return false;
     }
+
 }

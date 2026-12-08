@@ -1,11 +1,23 @@
-
-
-class program2
+import java.util.Scanner;
+class program2 
 {
     public static void main(String A[])
     {
-        int iValue1 = 11, iValue2 = 110, iResult = 0;
-        iResult = iValue1 + iValue2;
-        System.out.println("Addition is : " + iResult);
+        int iNo = 0;
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("Enter the frequency : ");
+        iNo = scanner.nextInt();
+
+        Display(iNo);
+    }
+
+    static void Display(int iNo)
+    {
+        int iCnt = 0;
+        for (iCnt = 1;  iCnt <= iNo; iCnt++)
+        {
+            System.out.println("That One Day ...");
+        }
     }
 }

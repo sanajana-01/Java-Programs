@@ -1,34 +1,28 @@
 import java.util.Scanner;
-
-class program5 {
-    public static void main(String A[]) {
-        
-        Scanner scanner = null;
-        int iNo1 = 0, iNo2 = 0, iAns = 0;
-        scanner = new Scanner(System.in);
-
-        System.out.println("Enter the first value : ");
-        if (!scanner.hasNextInt()) {
-            System.out.println("Invalid input");
-        }
-        iNo1 = scanner.nextInt();
-
-        System.out.println("Enter the second value : ");
-        if (!scanner.hasNextInt()) {
-            System.out.println("Invalid input");
-        }
-        iNo2 = scanner.nextInt();
-
-        add a = new add();
-        iAns = a.sum(iNo1, iNo2);
-        System.out.println("Addition is : " + iAns);
-    }
-}
-
-class add
+class program5 
 {
-    int sum(int iNo1, int iNo2)
+
+    public static void main(String A[])
     {
-        return iNo1 + iNo2;
+        int iValue = 0, iRepeat = 0;
+        Scanner scanner = new Scanner(System.in);
+        
+        System.out.println("Enter the number: ");
+        iValue = scanner.nextInt();
+
+        PrintEven(iValue);
+
+    }
+    static void PrintEven(int iNo)
+    {
+        int iCnt = 0;
+
+        for(iCnt = 1; iCnt <= iNo * 2; iCnt++)
+        {
+            if(iCnt % 2 == 0)
+            {
+                System.out.println(iCnt);
+            }
+        }
     }
 }

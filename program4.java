@@ -1,31 +1,26 @@
 import java.util.Scanner;
-
-class program4
+class program4 
 {
-    public static void main (String A[])
+    public static void main(String A[])
     {
-        Scanner scanner = null;
-        int iValue1 = 0, iValue2 = 0, iResult = 0,ia;
-        scanner = new Scanner(System.in);
+        int iNo = 0, iRepeat = 0;
+        Scanner scanner = new Scanner(System.in);
 
-        System.out.println("Enter the first value : ");
-        iValue1 = scanner.nextInt();
+        System.out.println("Enter the number to print: ");
+        iNo = scanner.nextInt();
 
-        System.out.println("Enter the second value : ");
-        iValue2 = scanner.nextInt();
+        System.out.println("Enter the Frequency : ");
+        iRepeat = scanner.nextInt();
 
-        iResult = sum.add(iValue1, iValue2);
-        System.out.println("Addition is :"+iResult);
+        Display(iNo, iRepeat);
     }
-}
-
-class sum
-{
-    static int add(int iNo1, int iNo2)
+    static void Display(int iNo, int iRepeat)
     {
-        int iAns = 0;
-
-        iAns = iNo1 + iNo2;
-        return  iAns;
+        int iCnt = 0;
+        for (iCnt = 1;  iCnt <= iRepeat; iCnt++)
+        {
+            System.out.println(iNo);
+        }
     }
+
 }
